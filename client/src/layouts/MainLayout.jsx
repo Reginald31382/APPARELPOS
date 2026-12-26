@@ -3,6 +3,7 @@ import AnnouncementBar from "../components/layout/AnnouncementBar";
 import StoreNavbar from "../components/layout/StoreNavbar";
 import StoreCartModal from "../modules/cart/StoreCartModal";
 import CustomModal from "../components/ui/CustomModal";
+import TawkChat from "../components/layout/TawkChat";
 import Footer from "../components/layout/Footer";
 
 import NewsletterModal from "../modules/newsletter/components/NewsletterModal";
@@ -16,6 +17,7 @@ const MainLayout = () => {
   const isHomePage = location.pathname === "/";
   return (
     <div className="min-h-screen flex flex-col bg-gray-100">
+      <TawkChat />
       <AnnouncementBar />
       <StoreNavbar />
       <div className="flex">
